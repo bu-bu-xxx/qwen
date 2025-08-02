@@ -1,0 +1,23 @@
+# Qwen3-Coder服务器依赖包
+# 核心深度学习框架（假设你的容器已安装）
+# torch>=2.0.0
+# torch_musa
+
+# Transformers和相关依赖
+transformers>=4.37.0
+tokenizers>=0.15.0
+accelerate>=0.25.0
+
+# Web服务框架
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# HTTP请求库（用于测试）
+requests>=2.28.0
+
+# 其他工具库
+numpy>=1.24.0
+tqdm>=4.65.0
+
+# 可选：如果需要更好的性能
+# flash-attn>=2.0.0  # 需要CUDA环境编译
